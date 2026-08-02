@@ -407,7 +407,7 @@ export default function HomePage() {
             </div>
             <div className="relative mt-8 h-56 overflow-hidden rounded-2xl border border-white/10 md:h-72">
               <Image
-                src="/images/portfolio/commercial-lounge-1.jpg"
+                src="/images/portfolio/bespoke-marble-1.jpg"
                 alt="Editorial interior lounge"
                 fill
                 className="object-cover"
@@ -464,7 +464,12 @@ export default function HomePage() {
             </div>
           </div>
 
-          <form className="space-y-4 rounded-2xl border border-white/10 bg-white/[0.03] p-6">
+          <form
+            id="myForm"
+            action="https://formspree.io/f/xgebkzdk"
+            method="POST"
+            className="space-y-4 rounded-2xl border border-white/10 bg-white/[0.03] p-6"
+          >
             <input
               type="text"
               name="name"

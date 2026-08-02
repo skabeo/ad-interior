@@ -7,16 +7,28 @@ export type PortfolioItem = {
 
 export const portfolioImages: PortfolioItem[] = [
   {
-    filename: "residential-penthouse-1.jpg",
+    filename: "residential-penthouse-2.jpeg",
     title: "Skyline Penthouse",
     category: "Residential",
-    location: "Abuja, Nigeria",
+    location: "Accra, Ghana",
+  },
+  {
+    filename: "residential-penthouse-3.jpeg",
+    title: "Skyline Penthouse",
+    category: "Residential",
+    location: "Accra, Ghana",
+  },
+  {
+    filename: "residential-penthouse-4.jpeg",
+    title: "Skyline Penthouse",
+    category: "Residential",
+    location: "Accra, Ghana",
   },
   {
     filename: "residential-villa-1.jpg",
     title: "Lakeside Villa",
     category: "Residential",
-    location: "Lagos, Nigeria",
+    location: "Tema, Ghana",
   },
   {
     filename: "commercial-hq-1.jpg",
@@ -25,21 +37,9 @@ export const portfolioImages: PortfolioItem[] = [
     location: "Accra, Ghana",
   },
   {
-    filename: "commercial-lounge-1.jpg",
-    title: "Luxury Members Lounge",
-    category: "Commercial",
-    location: "Nairobi, Kenya",
-  },
-  {
-    filename: "bespoke-walnut-1.jpg",
-    title: "Walnut Signature Collection",
-    category: "Bespoke Furniture",
-    location: "Cape Town, South Africa",
-  },
-  {
-    filename: "bespoke-marble-1.jpg",
-    title: "Marble & Brass Series",
-    category: "Bespoke Furniture",
-    location: "Dubai, UAE",
+    filename: "render1.jpeg",
+    title: "Executive Suite",
+    category: "Residential",
+    location: "Accra, Ghana",
   },
 ];
