@@ -192,14 +192,20 @@ export default function HomePage() {
                 every detail.
               </p>
               <div className="flex flex-wrap gap-4">
-                <Button className="h-11 bg-[#D4AF37] px-7 text-black hover:bg-[#C5A880]">
-                  Start Your Project <ArrowRight />
+                <Button
+                  asChild
+                  className="h-11 bg-[#D4AF37] px-7 text-black hover:bg-[#C5A880]"
+                >
+                  <a href="#contact">
+                    Start Your Project <ArrowRight />
+                  </a>
                 </Button>
                 <Button
+                  asChild
                   variant="outline"
                   className="h-11 border-white/30 bg-transparent px-7 text-white hover:bg-white/10"
                 >
-                  View Portfolio
+                  <a href="#portfolio">View Portfolio</a>
                 </Button>
               </div>
             </div>
