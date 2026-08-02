@@ -77,6 +77,12 @@ const processSteps = [
   "Execution & Styling",
 ];
 
+const socialLinks = [
+  { name: "Instagram", href: "https://www.instagram.com/adutwumwaa.xo/" },
+  { name: "LinkedIn", href: "#" },
+  { name: "Twitter", href: "#" },
+];
+
 export default function HomePage() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [heroIndex, setHeroIndex] = useState(0);
@@ -425,7 +431,7 @@ export default function HomePage() {
             <div className="space-y-4 text-white/80">
               <p className="flex items-center gap-3">
                 <Compass className="h-5 w-5 text-[#D4AF37]" />
-                24 Admiralty Way, Lekki Phase 1, Lagos
+                5th Circular Road, Cantonments
               </p>
               <p className="flex items-center gap-3">
                 <Clock3 className="h-5 w-5 text-[#D4AF37]" />
@@ -433,11 +439,27 @@ export default function HomePage() {
               </p>
               <p className="flex items-center gap-3">
                 <Phone className="h-5 w-5 text-[#D4AF37]" />
-                +234 800 000 0000
+                +233 59755 8440
               </p>
               <p className="flex items-center gap-3">
-                <MessageCircleMore className="h-5 w-5 text-[#D4AF37]" />
-                Instagram · LinkedIn · Pinterest
+                <MessageCircleMore className="h-5 w-5 shrink-0 text-[#D4AF37]" />
+                <span className="flex flex-wrap items-center gap-x-1">
+                  {socialLinks.map((link, index) => (
+                    <span key={link.name} className="inline-flex items-center">
+                      <a
+                        href={link.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="transition-colors duration-300 hover:text-[#D4AF37]"
+                      >
+                        {link.name}
+                      </a>
+                      {index < socialLinks.length - 1 ? (
+                        <span className="mx-1 text-white/50">·</span>
+                      ) : null}
+                    </span>
+                  ))}
+                </span>
               </p>
             </div>
           </div>
