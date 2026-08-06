@@ -472,7 +472,7 @@ export default function HomePage() {
 
           <form
             id="myForm"
-            action="https://formspree.io/f/xwlepbqa"
+            action="https://formspree.io/f/xaewnjkg"
             method="POST"
             className="space-y-4 rounded-2xl border border-white/10 bg-white/[0.03] p-6"
           >
